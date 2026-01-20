@@ -7,6 +7,7 @@ environment:
   sdk: ^3.6.1
 
 dependencies:
+  flutter_pdfview: ^1.4.4
   ui_kit:
     git:
       url: https://github.com/pffkilm/UI_Matule.git

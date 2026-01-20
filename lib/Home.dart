@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:new_matule/tabBar.dart';
 import 'package:ui_kit/ui_components/Menu.dart';
 import 'package:ui_kit/ui_kit.dart';
 class Search extends StatefulWidget {
@@ -13,7 +14,7 @@ class _searchState extends State<Search> {
   Widget build(BuildContext context) {
    return Scaffold(
      backgroundColor: Colors.white,
-     bottomNavigationBar:  ui.bottomNavigation.create(initialIndex: 0),
+     bottomNavigationBar:  Navigation(),
      body: Padding(padding: EdgeInsets.only(left: 20, top: 68),
      child: Column(
        crossAxisAlignment: CrossAxisAlignment.stretch,

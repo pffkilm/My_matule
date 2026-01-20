@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:new_matule/PasswordCreate.dart';
-import 'package:new_matule/login.dart';
+import 'package:new_matule/PasswordCreate0.dart';
+import 'package:new_matule/welcome.dart';
 import 'package:new_matule/profile.dart';
 import 'package:ui_kit/ui_kit.dart';
 

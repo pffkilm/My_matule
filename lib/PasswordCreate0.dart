@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:new_matule/Search.dart';
+import 'package:new_matule/Home.dart';
 import 'package:new_matule/createPassword.dart';
 import 'package:new_matule/profile.dart';
 import 'package:new_matule/splashScreen.dart';
